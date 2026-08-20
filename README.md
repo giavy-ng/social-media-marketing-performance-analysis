@@ -70,7 +70,7 @@ The analysis is observational and covers January 2024 to May 2025, with May 2025
 ## 📁 Project Structure
 
 ```text
-social-media-marketing-performance/
+social-media-marketing-performance-analysis/
 │
 ├── data/
 │   └── data-raw.xlsx
