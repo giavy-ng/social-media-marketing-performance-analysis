@@ -1,4 +1,4 @@
-# 📱 Social Media Marketing Performance Analytics
+# 📱 Social Media Marketing Performance Analysis
 This project analyzes social media content performance for a global IT company running campaigns across multiple platforms, including Facebook, Instagram, LinkedIn, TikTok, X.com, and YouTube.
 
 ## 🎯 Project Objectives
