@@ -40,13 +40,19 @@ The analysis follows an end-to-end analytical workflow:
 
 **Raw Data → Data Profiling → Data Quality Investigation → Data Cleaning & Validation → Exploratory Analysis → Findings → Recommendations**
 
-## 💡 Highlights
+## ✨ Highlights
 
-- `Content_Category` shows the strongest relationship with `Engagement_Rate`, with Educational and Customer Story content performing substantially above Entertainment.
-- Video reach is concentrated in specific content categories, particularly Product Promotion and Entertainment.
-- Platform-level engagement differences largely disappear after accounting for content mix.
-- YouTube shows a distinct advantage in live-stream reach.
-- Sponsorship increases reach more than engagement, with only a small incremental reach difference after controlling for format.
+- **Content category is the clearest differentiator in engagement.** Educational and Customer Story posts achieve an average `Engagement_Rate` of **19.9%**, compared with **7.5%** for Entertainment — approximately **2.6× higher**.
+
+- **Reach and engagement do not necessarily move together.** Product Promotion records the highest median post-level reach at **1.45M views**, despite having the second-lowest average engagement rate (**11.6%**).
+
+- **Video reach varies substantially by content category.** **86%** of Product Promotion video posts fall into the high-reach group, compared with **57%** of Entertainment videos and **27–31%** of videos in other categories.
+
+- **Platform differences largely disappear after accounting for content mix.** The raw engagement-rate spread across six platforms narrows from **1.52 percentage points** to **0.37–1.29 percentage points** within individual content categories, with no consistent platform leader.
+
+- **YouTube stands out for live-stream reach.** Its median `Live_Stream_Views` reaches **1.25M**, approximately **4.4–7.2×** the medians observed on the other platforms carrying live streams.
+
+- **Sponsorship is associated with higher reach, not higher engagement.** Sponsored posts have **39% higher median reach** overall, but the difference falls to approximately **8% among video posts**; engagement rate and CTR remain broadly similar to organic content.
 
 ## 🛠️ Tools & Technologies
 
